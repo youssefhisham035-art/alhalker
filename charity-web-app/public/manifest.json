@@ -1,0 +1,16 @@
+{
+    "name": "سجل الخير",
+    "short_name": "سجل الخير",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#10b981",
+    "icons": [
+        {
+            "src": "favicon.svg",
+            "type": "image/svg+xml",
+            "sizes": "192x192 512x512"
+        }
+    ],
+    "orientation": "portrait"
+}
